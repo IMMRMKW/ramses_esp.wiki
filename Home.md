@@ -11,7 +11,7 @@ Go to the project Releases page and download `ramses_esp_esp32_c6.bin`.
 1. Open [Espressif's Web Flasher](https://espressif.github.io/esptool-js/)
 2. Connect your ESP32-C6 via USB.
 3. Click "Connect" and select the correct serial port (use Windows Device Manager to verify the COM port if needed).
-4. Upload `ramses_esp_esp32_c6.bin`, and leave the offset as is. Click *Program*.
+4. Upload `ramses_esp_esp32_c6.bin`, change the offset to `0x0`. Click *Program*.
 
 ## 3. Initial Configuration
 
